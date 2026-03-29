@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap');
+
+:root {
+  --bg-deep: #02060f;
+  --bg-soft: rgba(5, 12, 24, 0.78);
+  --bg-panel: rgba(11, 24, 42, 0.64);
+  --line-strong: rgba(160, 224, 255, 0.34);
+  --line-soft: rgba(146, 204, 230, 0.18);
+  --text-main: #eff6ff;
+  --text-soft: #9db3c8;
+  --accent: #53d8ff;
+  --accent-strong: #7ff0c7;
+  --warning: #ffbf69;
+  --shadow-float: 0 18px 60px rgba(0, 0, 0, 0.48);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 20% 20%, #0a1830 0%, #02060f 52%, #000 100%);
+  color: var(--text-main);
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+}
+
+body {
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+  font: inherit;
+}
+
